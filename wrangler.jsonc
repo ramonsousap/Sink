@@ -42,7 +42,7 @@
     {
       "binding": "DB",
       "database_name": "sink",
-      "database_id": "ef964055-65bf-4b78-b109-ac9c9290ae62",
+      "database_id": "d95c0d1a-f378-4b06-9b8f-689cfebf7483",
       "migrations_dir": "drizzle"
     }
   ],
